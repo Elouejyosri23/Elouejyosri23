@@ -1,4 +1,38 @@
-## Hi there 👋
+## Hi, I'm Yousri 👋
+
+**Embedded Systems & IoT Engineering Student**  
+📍 Mahdia, Tunisia | 🧠 Edge AI | ⚙️ Hardware–Software Integration | 📱 Flutter
+
+---
+
+## 🚀 About Me
+I build practical engineering systems combining **embedded development**, **IoT connectivity**, and **edge AI deployment**.
+
+My focus is designing solutions that work under real constraints: **latency, memory, power, and reliability**.
+
+---
+
+## 🛠 Skills
+- **Embedded:** C/C++, sensor interfacing, UART / SPI / I2C  
+- **IoT:** real-time monitoring systems, cloud-ready architectures  
+- **Mobile:** Flutter, Dart, SQLite  
+- **Edge AI:** Python, TFLite / ONNX (in progress)  
+- **Tools:** Git/GitHub, Linux fundamentals  
+
+---
+
+## 🌍 Languages
+Arabic • French • English
+
+---
+
+## 📫 Contact
+📧 **elouejyosri70@gmail.com**  
+
+⭐ If you're interested in collaboration, internships, or project discussions, feel free to reach out.
+
+
+
 
 <!--
 **Elouejyosri23/Elouejyosri23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
