@@ -1,3 +1,6 @@
+<!-- Put this in a repo named exactly like your GitHub username, e.g. github.com/<Elouejyosri23>/<Elouejyosri23> --> <!-- Upload header.svg to the repo root (or /assets) --> <p align="center"> <img src="./header.svg" alt="Yousri Elouej, Mobile Systems and IoT engineering student" width="100%"/> </p>
+
+
 ## Hi, I'm Yousri 👋
 
 **Embedded Systems & IoT Engineering Student**  
