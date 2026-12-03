@@ -49,7 +49,6 @@ I'm an **AI enthusiast** and I'm actively learning AI: how machine learning and 
 
 - **AAF Production SARL** (August 2025): developed a mobile stock-management app
 - **Tunisie Telecom, Mahdia** (July 2025): one-month internship
-- **Santander Open Academy:** High-Performance Leadership, Lessons from Formula 1
 
 <!-- Add your best 2 or 3 repositories here, for example:
 ## 📌 Featured Projects
